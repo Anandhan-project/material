@@ -74,4 +74,5 @@ export default defineConfig([
 
 ```
 
-<video src="https://github.com/Anandhan-project/material/issues/1#issue-6963542880" control s></video>
+
+https://github.com/user-attachments/assets/33473cdc-5617-4589-a825-2ccdc8de146a
